@@ -7,20 +7,22 @@
 
 ## 应用索引
 
-- [BetterGI](#bettergi)
-- [DesktopTwin](#desktoptwin)
+- [bettergi](#bettergi)
+- [desktoptwin](#desktoptwin)
+- [fluxdo](#fluxdo)
+- [hghub](#hghub)
 - [ja-netfilter](#ja-netfilter)
-- [Kazumi](#kazumi)
+- [kazumi](#kazumi)
 - [lx-music-desktop](#lx-music-desktop)
 - [lx-music-desktop-beta](#lx-music-desktop-beta)
-- [MaaPetit](#maapetit)
-- [March7thAssistant](#march7thassistant)
-- [PetitPad](#petitpad)
-- [PiliPlus](#piliplus)
+- [maapetit](#maapetit)
+- [march7thassistant](#march7thassistant)
+- [petitpad](#petitpad)
+- [piliplus](#piliplus)
 - [ptr](#ptr)
-- [RadeonTuner](#radeontuner)
+- [radeontuner](#radeontuner)
 
-## BetterGI
+## bettergi
 
 - **版本：** 0.68.0
 - **描述：** 更好的原神：基于计算机视觉技术的《原神》自动化辅助工具，支持自动拾取、自动剧情、自动钓鱼、自动伐木、自动刷本等功能。
@@ -34,14 +36,14 @@
    ```
 
    ```powershell
-   scoop install lssa/BetterGI
+   scoop install lssa/bettergi
    ```
 
    ```powershell
-   sudo scoop install lssa/BetterGI -g
+   sudo scoop install lssa/bettergi -g
    ```
 
-## DesktopTwin
+## desktoptwin
 
 - **版本：** 0.6.1
 - **描述：** 把 Windows 子会话变成桌面上的一扇窗口（桌面分身），让同一台电脑同时运行两套独立的桌面与全屏程序。
@@ -55,11 +57,53 @@
    ```
 
    ```powershell
-   scoop install lssa/DesktopTwin
+   scoop install lssa/desktoptwin
    ```
 
    ```powershell
-   sudo scoop install lssa/DesktopTwin -g
+   sudo scoop install lssa/desktoptwin -g
+   ```
+
+## fluxdo
+
+- **版本：** 0.2.33
+- **描述：** 一个真诚、友善、团结、专业的 Linux.do 第三方客户端。
+- **许可证：** GPL-3.0-only
+- **主页：** [访问主页](https://github.com/Lingyan000/fluxdo)
+- **最后更新时间：** 2026-12-25
+- **安装命令**
+
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
+
+   ```powershell
+   scoop install lssa/fluxdo
+   ```
+
+   ```powershell
+   sudo scoop install lssa/fluxdo -g
+   ```
+
+## hghub
+
+- **版本：** 0.0.11
+- **描述：** 一个通过插件连接内容的通用视频播放器，支持 HLS 与普通视频、本地收藏、观看历史与续播进度。
+- **许可证：** PolyForm-Noncommercial-1.0.0
+- **主页：** [访问主页](https://github.com/Minireel/HGhub)
+- **最后更新时间：** 2026-12-25
+- **安装命令**
+
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
+
+   ```powershell
+   scoop install lssa/hghub
+   ```
+
+   ```powershell
+   sudo scoop install lssa/hghub -g
    ```
 
 ## ja-netfilter
@@ -83,7 +127,7 @@
    sudo scoop install lssa/ja-netfilter -g
    ```
 
-## Kazumi
+## kazumi
 
 - **版本：** 2.5.1
 - **描述：** 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
@@ -97,11 +141,11 @@
    ```
 
    ```powershell
-   scoop install lssa/Kazumi
+   scoop install lssa/kazumi
    ```
 
    ```powershell
-   sudo scoop install lssa/Kazumi -g
+   sudo scoop install lssa/kazumi -g
    ```
 
 ## lx-music-desktop
@@ -131,7 +175,7 @@
 - **描述：** An electron-based music player - beta version.
 - **许可证：** Apache-2.0
 - **主页：** [访问主页](https://lyswhut.github.io/lx-music-doc)
-- **最后更新时间：** 2026-12-24
+- **最后更新时间：** 2026-12-25
 - **安装命令**
 
    ```powershell
@@ -146,7 +190,7 @@
    sudo scoop install lssa/lx-music-desktop-beta -g
    ```
 
-## MaaPetit
+## maapetit
 
 - **版本：** 0.3.0-beta.5
 - **描述：** 《星布谷地》（Petit Planet）游戏自动化小助手，基于 MaaFramework 与图像识别，支持日常领奖、自动寻路、自动钓鱼等功能。
@@ -160,14 +204,14 @@
    ```
 
    ```powershell
-   scoop install lssa/MaaPetit
+   scoop install lssa/maapetit
    ```
 
    ```powershell
-   sudo scoop install lssa/MaaPetit -g
+   sudo scoop install lssa/maapetit -g
    ```
 
-## March7thAssistant
+## march7thassistant
 
 - **版本：** 2026.12.23
 - **描述：** 《崩坏：星穹铁道》开源自动化助手：日常交给三月七，开拓留给你。
@@ -181,14 +225,14 @@
    ```
 
    ```powershell
-   scoop install lssa/March7thAssistant
+   scoop install lssa/march7thassistant
    ```
 
    ```powershell
-   sudo scoop install lssa/March7thAssistant -g
+   sudo scoop install lssa/march7thassistant -g
    ```
 
-## PetitPad
+## petitpad
 
 - **版本：** 2.0.8
 - **描述：** 《星布谷地》（Petit Planet）多协议原生手柄适配工作台，支持 USB/蓝牙直连 DualSense、Xbox/国产手柄与 Switch Pro。
@@ -202,14 +246,14 @@
    ```
 
    ```powershell
-   scoop install lssa/PetitPad
+   scoop install lssa/petitpad
    ```
 
    ```powershell
-   sudo scoop install lssa/PetitPad -g
+   sudo scoop install lssa/petitpad -g
    ```
 
-## PiliPlus
+## piliplus
 
 - **版本：** 1.1.6
 - **描述：** 使用 Flutter 开发的 BiliBili 第三方客户端。
@@ -223,11 +267,11 @@
    ```
 
    ```powershell
-   scoop install lssa/PiliPlus
+   scoop install lssa/piliplus
    ```
 
    ```powershell
-   sudo scoop install lssa/PiliPlus -g
+   sudo scoop install lssa/piliplus -g
    ```
 
 ## ptr
@@ -251,7 +295,7 @@
    sudo scoop install lssa/ptr -g
    ```
 
-## RadeonTuner
+## radeontuner
 
 - **版本：** 0.76.0.0
 - **描述：** An easy-to-use alternative to the AMD Adrenalin Software for users who want the basics and use the driver-only install type.
@@ -265,9 +309,9 @@
    ```
 
    ```powershell
-   scoop install lssa/RadeonTuner
+   scoop install lssa/radeontuner
    ```
 
    ```powershell
-   sudo scoop install lssa/RadeonTuner -g
+   sudo scoop install lssa/radeontuner -g
    ```
