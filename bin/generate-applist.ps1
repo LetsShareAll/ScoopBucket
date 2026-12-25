@@ -10,7 +10,31 @@ try {
     $bucketName = 'lssa'
     $bucketUrl = 'https://github.com/LetsShareAll/ScoopBucket.git'
 
-    # 生成与 GitHub Markdown 标题锚点一致的链接标识
+    # Keep this script ASCII-only: Windows PowerShell 5.1 may misparse UTF-8 files without a BOM.
+    # Chinese output strings are stored as \uXXXX escapes and decoded at runtime.
+    function ConvertFrom-UnicodeEscape([string]$Text) {
+        return [regex]::Unescape($Text)
+    }
+
+    $text = @{
+        PageTitle = ConvertFrom-UnicodeEscape('# \u5e94\u7528\u5217\u8868')
+        TipCopy = ConvertFrom-UnicodeEscape('> \u6bcf\u4e2a\u4ee3\u7801\u5757\u53f3\u4e0a\u89d2\u90fd\u6709\u590d\u5236\u6309\u94ae\uff0c\u53ef\u6309\u9700\u5206\u522b\u590d\u5236\u4e0b\u9762\u7684\u547d\u4ee4\u3002')
+        TipCommands = ConvertFrom-UnicodeEscape('\u6bcf\u4e2a\u5e94\u7528\u63d0\u4f9b\u4e09\u6761\u72ec\u7acb\u547d\u4ee4\uff1a\u6dfb\u52a0 Bucket\u3001Scoop \u5b89\u88c5\u548c\u5168\u5c40\u5b89\u88c5\u3002')
+        IndexTitle = ConvertFrom-UnicodeEscape('## \u5e94\u7528\u7d22\u5f15')
+        Unknown = ConvertFrom-UnicodeEscape('\u672a\u77e5')
+        NoDescription = ConvertFrom-UnicodeEscape('\u6682\u65e0\u63cf\u8ff0')
+        HomepageLink = ConvertFrom-UnicodeEscape('\u8bbf\u95ee\u4e3b\u9875')
+        VersionLabel = ConvertFrom-UnicodeEscape('- **\u7248\u672c\uff1a**')
+        DescriptionLabel = ConvertFrom-UnicodeEscape('- **\u63cf\u8ff0\uff1a**')
+        LicenseLabel = ConvertFrom-UnicodeEscape('- **\u8bb8\u53ef\u8bc1\uff1a**')
+        HomepageLabel = ConvertFrom-UnicodeEscape('- **\u4e3b\u9875\uff1a**')
+        UpdatedLabel = ConvertFrom-UnicodeEscape('- **\u6700\u540e\u66f4\u65b0\u65f6\u95f4\uff1a**')
+        CommandHeading = ConvertFrom-UnicodeEscape('**\u5b89\u88c5\u547d\u4ee4**')
+        StatusLabel = ConvertFrom-UnicodeEscape('- **\u72b6\u6001\uff1a**')
+        ParseFailed = ConvertFrom-UnicodeEscape('\u6e05\u5355\u89e3\u6790\u5931\u8d25')
+    }
+
+    # Build a slug that matches the anchor GitHub generates for the app heading
     function Get-AppAnchor([string]$AppName) {
         $slug = $AppName.Trim().ToLowerInvariant()
         $slug = $slug -replace '[^\p{L}\p{N}\s_-]', ''
@@ -18,7 +42,7 @@ try {
         return $slug
     }
 
-    # 按清单文件名排序，保证每次生成的结果顺序一致
+    # Sort by manifest file name so every generated list has the same order
     $manifestFiles = Get-ChildItem -Path $BucketPath -Filter '*.json' | Sort-Object { $_.BaseName.ToLowerInvariant() }
     $indexLines = @()
     $sectionLines = @()
@@ -34,17 +58,17 @@ try {
             if (-not $name) { $name = $packageName }
 
             $version = $manifest.version
-            if (-not $version) { $version = '未知' }
+            if (-not $version) { $version = $text.Unknown }
 
             $description = $manifest.description
-            if (-not $description) { $description = '暂无描述' }
+            if (-not $description) { $description = $text.NoDescription }
 
             $license = $manifest.license
-            if (-not $license) { $license = '未知' }
+            if (-not $license) { $license = $text.Unknown }
 
             $homepage = $manifest.homepage
             if ($homepage) {
-                $homepageMarkdown = "[访问主页]($homepage)"
+                $homepageMarkdown = "[$($text.HomepageLink)]($homepage)"
             }
             else {
                 $homepageMarkdown = '-'
@@ -56,13 +80,13 @@ try {
             $indexLines += "- [$name](#$anchor)"
             $sectionLines += "## $name"
             $sectionLines += ''
-            $sectionLines += "- **版本：** $version"
-            $sectionLines += "- **描述：** $description"
-            $sectionLines += "- **许可证：** $license"
-            $sectionLines += "- **主页：** $homepageMarkdown"
-            $sectionLines += "- **最后更新时间：** $lastModified"
+            $sectionLines += "$($text.VersionLabel) $version"
+            $sectionLines += "$($text.DescriptionLabel) $description"
+            $sectionLines += "$($text.LicenseLabel) $license"
+            $sectionLines += "$($text.HomepageLabel) $homepageMarkdown"
+            $sectionLines += "$($text.UpdatedLabel) $lastModified"
             $sectionLines += ''
-            $sectionLines += '**安装命令**'
+            $sectionLines += $text.CommandHeading
             $sectionLines += ''
             $sectionLines += '```powershell'
             $sectionLines += "scoop bucket add $bucketName $bucketUrl"
@@ -82,20 +106,20 @@ try {
             $indexLines += "- [$packageName](#$anchor)"
             $sectionLines += "## $packageName"
             $sectionLines += ''
-            $sectionLines += '- **状态：** 清单解析失败'
+            $sectionLines += "$($text.StatusLabel) $($text.ParseFailed)"
             $sectionLines += ''
         }
     }
 
     $output = @()
-    $output += '# 应用列表'
+    $output += $text.PageTitle
     $output += ''
     $output += '> [!TIP]'
-    $output += '> 每个代码块右上角都有复制按钮，可按需分别复制下面的命令。'
+    $output += $text.TipCopy
     $output += ''
-    $output += '每个应用提供三条独立命令：添加 Bucket、Scoop 安装和全局安装。'
+    $output += $text.TipCommands
     $output += ''
-    $output += '## 应用索引'
+    $output += $text.IndexTitle
     $output += ''
     $output += $indexLines
     $output += ''
@@ -105,7 +129,10 @@ try {
         $output = $output[0..($output.Count - 2)]
     }
 
-    $output | Out-File -FilePath $OutputPath -Encoding UTF8
+    # Always write UTF-8 without BOM and CRLF line endings
+    $markdown = ($output -join "`r`n") + "`r`n"
+    $resolvedOutputPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputPath)
+    [System.IO.File]::WriteAllText($resolvedOutputPath, $markdown, [System.Text.UTF8Encoding]::new($false))
     Write-Host "Generation completed: $OutputPath"
 
     Set-Location $executionPath
