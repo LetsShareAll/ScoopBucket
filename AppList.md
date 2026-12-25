@@ -27,20 +27,19 @@
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/babalae/better-genshin-impact)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/BetterGI
+   ```
 
-```powershell
-scoop install lssa/BetterGI
-```
-
-```powershell
-sudo scoop install lssa/BetterGI -g
-```
+   ```powershell
+   sudo scoop install lssa/BetterGI -g
+   ```
 
 ## DesktopTwin
 
@@ -49,20 +48,19 @@ sudo scoop install lssa/BetterGI -g
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/batvbs/DesktopTwin)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/DesktopTwin
+   ```
 
-```powershell
-scoop install lssa/DesktopTwin
-```
-
-```powershell
-sudo scoop install lssa/DesktopTwin -g
-```
+   ```powershell
+   sudo scoop install lssa/DesktopTwin -g
+   ```
 
 ## ja-netfilter
 
@@ -71,20 +69,19 @@ sudo scoop install lssa/DesktopTwin -g
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://gitee.com/ja-netfilter/ja-netfilter)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/ja-netfilter
+   ```
 
-```powershell
-scoop install lssa/ja-netfilter
-```
-
-```powershell
-sudo scoop install lssa/ja-netfilter -g
-```
+   ```powershell
+   sudo scoop install lssa/ja-netfilter -g
+   ```
 
 ## Kazumi
 
@@ -93,20 +90,19 @@ sudo scoop install lssa/ja-netfilter -g
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://kazumi.app/)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/Kazumi
+   ```
 
-```powershell
-scoop install lssa/Kazumi
-```
-
-```powershell
-sudo scoop install lssa/Kazumi -g
-```
+   ```powershell
+   sudo scoop install lssa/Kazumi -g
+   ```
 
 ## lx-music-desktop
 
@@ -115,20 +111,19 @@ sudo scoop install lssa/Kazumi -g
 - **许可证：** Apache-2.0
 - **主页：** [访问主页](https://lyswhut.github.io/lx-music-doc)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/lx-music-desktop
+   ```
 
-```powershell
-scoop install lssa/lx-music-desktop
-```
-
-```powershell
-sudo scoop install lssa/lx-music-desktop -g
-```
+   ```powershell
+   sudo scoop install lssa/lx-music-desktop -g
+   ```
 
 ## lx-music-desktop-beta
 
@@ -137,20 +132,19 @@ sudo scoop install lssa/lx-music-desktop -g
 - **许可证：** Apache-2.0
 - **主页：** [访问主页](https://lyswhut.github.io/lx-music-doc)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/lx-music-desktop-beta
+   ```
 
-```powershell
-scoop install lssa/lx-music-desktop-beta
-```
-
-```powershell
-sudo scoop install lssa/lx-music-desktop-beta -g
-```
+   ```powershell
+   sudo scoop install lssa/lx-music-desktop-beta -g
+   ```
 
 ## MaaPetit
 
@@ -159,20 +153,19 @@ sudo scoop install lssa/lx-music-desktop-beta -g
 - **许可证：** AGPL-3.0-only
 - **主页：** [访问主页](https://github.com/architect9331/MaaPetit)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/MaaPetit
+   ```
 
-```powershell
-scoop install lssa/MaaPetit
-```
-
-```powershell
-sudo scoop install lssa/MaaPetit -g
-```
+   ```powershell
+   sudo scoop install lssa/MaaPetit -g
+   ```
 
 ## March7thAssistant
 
@@ -181,20 +174,19 @@ sudo scoop install lssa/MaaPetit -g
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/moesnow/March7thAssistant)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/March7thAssistant
+   ```
 
-```powershell
-scoop install lssa/March7thAssistant
-```
-
-```powershell
-sudo scoop install lssa/March7thAssistant -g
-```
+   ```powershell
+   sudo scoop install lssa/March7thAssistant -g
+   ```
 
 ## PetitPad
 
@@ -203,20 +195,19 @@ sudo scoop install lssa/March7thAssistant -g
 - **许可证：** Proprietary
 - **主页：** [访问主页](https://github.com/chixialiangkong/Petit_Planet_DualSense_Controller)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/PetitPad
+   ```
 
-```powershell
-scoop install lssa/PetitPad
-```
-
-```powershell
-sudo scoop install lssa/PetitPad -g
-```
+   ```powershell
+   sudo scoop install lssa/PetitPad -g
+   ```
 
 ## PiliPlus
 
@@ -225,20 +216,19 @@ sudo scoop install lssa/PetitPad -g
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://github.com/bggRGjQaUbCoE/PiliPlus)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/PiliPlus
+   ```
 
-```powershell
-scoop install lssa/PiliPlus
-```
-
-```powershell
-sudo scoop install lssa/PiliPlus -g
-```
+   ```powershell
+   sudo scoop install lssa/PiliPlus -g
+   ```
 
 ## ptr
 
@@ -247,20 +237,19 @@ sudo scoop install lssa/PiliPlus -g
 - **许可证：** MIT
 - **主页：** [访问主页](https://github.com/8LWXpg/ptr)
 - **最后更新时间：** 2026-12-24
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/ptr
+   ```
 
-```powershell
-scoop install lssa/ptr
-```
-
-```powershell
-sudo scoop install lssa/ptr -g
-```
+   ```powershell
+   sudo scoop install lssa/ptr -g
+   ```
 
 ## RadeonTuner
 
@@ -269,17 +258,16 @@ sudo scoop install lssa/ptr -g
 - **许可证：** Proprietary
 - **主页：** [访问主页](https://github.com/dumbie/RadeonTuner)
 - **最后更新时间：** 2026-12-25
+- **安装命令**
 
-**安装命令**
+   ```powershell
+   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+   ```
 
-```powershell
-scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-```
+   ```powershell
+   scoop install lssa/RadeonTuner
+   ```
 
-```powershell
-scoop install lssa/RadeonTuner
-```
-
-```powershell
-sudo scoop install lssa/RadeonTuner -g
-```
+   ```powershell
+   sudo scoop install lssa/RadeonTuner -g
+   ```

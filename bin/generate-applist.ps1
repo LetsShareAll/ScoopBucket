@@ -29,7 +29,7 @@ try {
         LicenseLabel = ConvertFrom-UnicodeEscape('- **\u8bb8\u53ef\u8bc1\uff1a**')
         HomepageLabel = ConvertFrom-UnicodeEscape('- **\u4e3b\u9875\uff1a**')
         UpdatedLabel = ConvertFrom-UnicodeEscape('- **\u6700\u540e\u66f4\u65b0\u65f6\u95f4\uff1a**')
-        CommandHeading = ConvertFrom-UnicodeEscape('**\u5b89\u88c5\u547d\u4ee4**')
+        CommandHeading = ConvertFrom-UnicodeEscape('- **\u5b89\u88c5\u547d\u4ee4**')
         StatusLabel = ConvertFrom-UnicodeEscape('- **\u72b6\u6001\uff1a**')
         ParseFailed = ConvertFrom-UnicodeEscape('\u6e05\u5355\u89e3\u6790\u5931\u8d25')
     }
@@ -85,20 +85,19 @@ try {
             $sectionLines += "$($text.LicenseLabel) $license"
             $sectionLines += "$($text.HomepageLabel) $homepageMarkdown"
             $sectionLines += "$($text.UpdatedLabel) $lastModified"
-            $sectionLines += ''
             $sectionLines += $text.CommandHeading
             $sectionLines += ''
-            $sectionLines += '```powershell'
-            $sectionLines += "scoop bucket add $bucketName $bucketUrl"
-            $sectionLines += '```'
+            $sectionLines += '   ```powershell'
+            $sectionLines += "   scoop bucket add $bucketName $bucketUrl"
+            $sectionLines += '   ```'
             $sectionLines += ''
-            $sectionLines += '```powershell'
-            $sectionLines += "scoop install $bucketName/$packageName"
-            $sectionLines += '```'
+            $sectionLines += '   ```powershell'
+            $sectionLines += "   scoop install $bucketName/$packageName"
+            $sectionLines += '   ```'
             $sectionLines += ''
-            $sectionLines += '```powershell'
-            $sectionLines += "sudo scoop install $bucketName/$packageName -g"
-            $sectionLines += '```'
+            $sectionLines += '   ```powershell'
+            $sectionLines += "   sudo scoop install $bucketName/$packageName -g"
+            $sectionLines += '   ```'
             $sectionLines += ''
         }
         catch {
