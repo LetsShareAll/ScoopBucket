@@ -9,6 +9,7 @@ try {
 
     $bucketName = 'lssa'
     $bucketUrl = 'https://github.com/LetsShareAll/ScoopBucket.git'
+    $manifestBaseUrl = 'https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket'
 
     # Keep this script ASCII-only: Windows PowerShell 5.1 may misparse UTF-8 files without a BOM.
     # Chinese output strings are stored as \uXXXX escapes and decoded at runtime.
@@ -28,6 +29,7 @@ try {
         DescriptionLabel = ConvertFrom-UnicodeEscape('- **\u63cf\u8ff0\uff1a**')
         LicenseLabel = ConvertFrom-UnicodeEscape('- **\u8bb8\u53ef\u8bc1\uff1a**')
         HomepageLabel = ConvertFrom-UnicodeEscape('- **\u4e3b\u9875\uff1a**')
+        ManifestLabel = ConvertFrom-UnicodeEscape('- **Manifest\uff1a**')
         UpdatedLabel = ConvertFrom-UnicodeEscape('- **\u6700\u540e\u66f4\u65b0\u65f6\u95f4\uff1a**')
         CommandHeading = ConvertFrom-UnicodeEscape('- **\u5b89\u88c5\u547d\u4ee4**')
         StatusLabel = ConvertFrom-UnicodeEscape('- **\u72b6\u6001\uff1a**')
@@ -49,6 +51,7 @@ try {
 
     foreach ($file in $manifestFiles) {
         $packageName = $file.BaseName
+        $manifestMarkdown = "[$packageName.json]($manifestBaseUrl/$packageName.json)"
 
         try {
             $content = Get-Content $file.FullName -Raw -Encoding UTF8
@@ -84,6 +87,7 @@ try {
             $sectionLines += "$($text.DescriptionLabel) $description"
             $sectionLines += "$($text.LicenseLabel) $license"
             $sectionLines += "$($text.HomepageLabel) $homepageMarkdown"
+            $sectionLines += "$($text.ManifestLabel) $manifestMarkdown"
             $sectionLines += "$($text.UpdatedLabel) $lastModified"
             $sectionLines += $text.CommandHeading
             $sectionLines += ''
@@ -106,6 +110,7 @@ try {
             $sectionLines += "## $packageName"
             $sectionLines += ''
             $sectionLines += "$($text.StatusLabel) $($text.ParseFailed)"
+            $sectionLines += "$($text.ManifestLabel) $manifestMarkdown"
             $sectionLines += ''
         }
     }
