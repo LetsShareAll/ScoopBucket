@@ -24,6 +24,10 @@
         ]
     ],
     "persist": "portable",
+    "notes": [
+        "LX Music 为便携版应用：portable 目录由 Scoop persist 保留。",
+        "普通卸载不会删除该目录；执行 scoop uninstall lx-music-desktop --purge 时会一并删除。"
+    ],
     "checkver": {
         "github": "https://github.com/lyswhut/lx-music-desktop"
     },

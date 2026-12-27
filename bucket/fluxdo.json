@@ -20,7 +20,7 @@
         "FluxDO 不是便携版应用。",
         "设置、窗口状态、插件、字体/OCR 模型、DOH 证书与 WebView2 数据等存储于“%APPDATA%\\com.example\\FluxDO”。",
         "Hive 数据库、日志、登录 Cookie、离线收藏正文与 AI 生成图片写入用户“文档”目录下的 hive、logs、.cookies、bookmark_articles、ai_generated_images 等子目录；下载文件默认保存到系统“下载”目录。",
-        "执行 scoop uninstall --purge 时仅自动清理“%APPDATA%\\com.example\\FluxDO”；“文档”目录中的数据不会被自动删除，请按需手动备份或清理。"
+        "普通卸载不会删除上述数据；执行 scoop uninstall fluxdo --purge 时仅自动清理“%APPDATA%\\com.example\\FluxDO”，“文档”目录中的数据不会被自动删除，请按需手动备份或清理。"
     ],
     "checkver": {
         "github": "https://github.com/Lingyan000/fluxdo"

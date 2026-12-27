@@ -22,8 +22,9 @@
         "log\\screenshot"
     ],
     "notes": [
-        "BetterGI 为便携式应用：User（配置、脚本、键鼠录制、插件数据等）、Plugins（已安装插件及可选运行时）与 log\\screenshot（手动截图）由 Scoop persist 保留。",
-        "log 下的运行日志与调试图片、Data（缓存、下载、临时文件、WebView2 数据）以及 Repos（可重新拉取的脚本仓库）不持久化，更新时会被清理。"
+        "BetterGI 为便携版应用：User（配置、脚本、键鼠录制、插件数据等）、Plugins（已安装插件及可选运行时）与 log\\screenshot（手动截图）由 Scoop persist 保留。",
+        "log 下的运行日志与调试图片、Data（缓存、下载、临时文件、WebView2 数据）以及 Repos（可重新拉取的脚本仓库）不持久化，更新时会被清理。",
+        "普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall bettergi --purge 时会一并删除。"
     ],
     "checkver": {
         "github": "https://github.com/babalae/better-genshin-impact"
