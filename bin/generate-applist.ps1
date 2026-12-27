@@ -35,7 +35,11 @@ try {
         ManifestLabel = ConvertFrom-UnicodeEscape('- **\u6e05\u5355\uff1a**')
         UpdatedLabel = ConvertFrom-UnicodeEscape("- **\u66f4\u65b0\u65f6\u95f4\uff08UTC$UtcOffsetLabel\uff09\uff1a**")
         NotesLabel = ConvertFrom-UnicodeEscape('- **\u6ce8\u610f\u4e8b\u9879\uff1a**')
-        CommandHeading = ConvertFrom-UnicodeEscape('- **\u5b89\u88c5\u547d\u4ee4**')
+        CommandHeading = ConvertFrom-UnicodeEscape('- **\u5b89\u88c5\u547d\u4ee4\uff1a**')
+        CommandAddBucket = ConvertFrom-UnicodeEscape('  1. \u6dfb\u52a0\u0020\u0042\u0075\u0063\u006b\u0065\u0074\uff1a')
+        CommandInstall = ConvertFrom-UnicodeEscape('  2. \u5b89\u88c5\u8f6f\u4ef6\uff08\u4e8c\u9009\u4e00\uff09\uff1a')
+        CommandUserInstall = ConvertFrom-UnicodeEscape('     - \u7528\u6237\u5b89\u88c5\uff1a')
+        CommandGlobalInstall = ConvertFrom-UnicodeEscape('     - \u5168\u5c40\u5b89\u88c5\uff1a')
         StatusLabel = ConvertFrom-UnicodeEscape('- **\u89e3\u6790\u72b6\u6001\uff1a**')
         ParseFailed = ConvertFrom-UnicodeEscape('\u6e05\u5355\u89e3\u6790\u5931\u8d25')
     }
@@ -151,17 +155,25 @@ try {
             }
             $sectionLines += $text.CommandHeading
             $sectionLines += ''
-            $sectionLines += '   ```powershell'
-            $sectionLines += "   scoop bucket add $bucketName $bucketUrl"
-            $sectionLines += '   ```'
+            $sectionLines += $text.CommandAddBucket
             $sectionLines += ''
-            $sectionLines += '   ```powershell'
-            $sectionLines += "   scoop install $bucketName/$packageName"
-            $sectionLines += '   ```'
+            $sectionLines += '     ```powershell'
+            $sectionLines += "     scoop bucket add $bucketName $bucketUrl"
+            $sectionLines += '     ```'
             $sectionLines += ''
-            $sectionLines += '   ```powershell'
-            $sectionLines += "   sudo scoop install $bucketName/$packageName -g"
-            $sectionLines += '   ```'
+            $sectionLines += $text.CommandInstall
+            $sectionLines += ''
+            $sectionLines += $text.CommandUserInstall
+            $sectionLines += ''
+            $sectionLines += '       ```powershell'
+            $sectionLines += "       scoop install $bucketName/$packageName"
+            $sectionLines += '       ```'
+            $sectionLines += ''
+            $sectionLines += $text.CommandGlobalInstall
+            $sectionLines += ''
+            $sectionLines += '       ```powershell'
+            $sectionLines += "       sudo scoop install $bucketName/$packageName -g"
+            $sectionLines += '       ```'
             $sectionLines += ''
         }
         catch {

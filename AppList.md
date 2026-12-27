@@ -33,19 +33,27 @@
   - BetterGI 为便携版应用：User（配置、脚本、键鼠录制、插件数据等）、Plugins（已安装插件及可选运行时）与 log\screenshot（手动截图）由 Scoop persist 保留。
   - log 下的运行日志与调试图片、Data（缓存、下载、临时文件、WebView2 数据）以及 Repos（可重新拉取的脚本仓库）不持久化，更新时会被清理。
   - 普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall bettergi --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/bettergi
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/bettergi -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/bettergi
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/bettergi -g
+       ```
 
 ## desktoptwin
 
@@ -60,19 +68,27 @@
   - 设置、日志与流程数据存储于“%APPDATA%\DesktopTwin”。
   - MCP 令牌存储于“%LOCALAPPDATA%\DesktopTwin”，会话代理与修复数据存储于“%PROGRAMDATA%\DesktopTwin”，临时数据位于“%TEMP%\DesktopTwin”。
   - 普通卸载不会删除上述数据；执行 scoop uninstall desktoptwin --purge 时会一并删除，请注意备份！
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/desktoptwin
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/desktoptwin -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/desktoptwin
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/desktoptwin -g
+       ```
 
 ## fluxdo
 
@@ -86,19 +102,27 @@
   - 设置、窗口状态、插件、字体/OCR 模型、DOH 证书与 WebView2 数据等存储于“%APPDATA%\com.example\FluxDO”。
   - Hive 数据库、日志、登录 Cookie、离线收藏正文与 AI 生成图片写入用户“文档”目录下的 hive、logs、.cookies、bookmark_articles、ai_generated_images 等子目录；下载文件默认保存到系统“下载”目录。
   - 普通卸载不会删除上述数据；执行 scoop uninstall fluxdo --purge 时仅自动清理“%APPDATA%\com.example\FluxDO”，“文档”目录中的数据不会被自动删除，请按需手动备份或清理。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/fluxdo
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/fluxdo -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/fluxdo
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/fluxdo -g
+       ```
 
 ## hghub
 
@@ -114,19 +138,27 @@
   - 插件、片库、设置、登录 Cookie、网络代理、窗口状态与调试日志等存储于“%APPDATA%\com.hghub.player”（hpp 子目录、debug.log 等）。
   - 界面偏好等 WebView2 本地存储与缓存位于“%LOCALAPPDATA%\com.hghub.player”。
   - 普通卸载不会删除上述数据；执行 scoop uninstall hghub --purge 时会一并删除，请注意备份！
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/hghub
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/hghub -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/hghub
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/hghub -g
+       ```
 
 ## ja-netfilter
 
@@ -140,19 +172,27 @@
   - ja-netfilter 为便携版应用：仅通过 custom 尾缀使用的 config-custom 与 plugins-custom 目录由 Scoop persist 保留；默认的 config、plugins 不持久化，更新时会被清理。
   - 建议在 config-custom 与 plugins-custom 中添加或修改配置与插件；官方默认的 config、plugins 不会自动复制到这两个目录，请按需手动复制。
   - 普通卸载不会删除上述由 Scoop persist 保留的目录；执行 scoop uninstall ja-netfilter --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/ja-netfilter
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/ja-netfilter -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/ja-netfilter
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/ja-netfilter -g
+       ```
 
 ## kazumi
 
@@ -165,19 +205,27 @@
   - Kazumi 不是便携版应用。
   - 其设置文件存储于“%APPDATA%\com.example\kazumi”，本地数据存储于“%LOCALAPPDATA%\com.example\kazumi”。
   - 普通卸载不会删除上述数据；执行 scoop uninstall kazumi --purge 时会一并删除，请注意备份！
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/kazumi
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/kazumi -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/kazumi
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/kazumi -g
+       ```
 
 ## lx-music-desktop
 
@@ -189,19 +237,27 @@
 - **注意事项：**
   - LX Music 为便携版应用：portable 目录由 Scoop persist 保留。
   - 普通卸载不会删除该目录；执行 scoop uninstall lx-music-desktop --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/lx-music-desktop
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/lx-music-desktop -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/lx-music-desktop
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/lx-music-desktop -g
+       ```
 
 ## lx-music-desktop-beta
 
@@ -213,19 +269,27 @@
 - **注意事项：**
   - LX Music Beta 为便携版应用：portable 目录由 Scoop persist 保留。
   - 普通卸载不会删除该目录；执行 scoop uninstall lx-music-desktop-beta --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/lx-music-desktop-beta
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/lx-music-desktop-beta -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/lx-music-desktop-beta
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/lx-music-desktop-beta -g
+       ```
 
 ## maapetit
 
@@ -238,19 +302,27 @@
   - MaaPetit 为便携版应用：config（配置、账号与统计等）、assets（自定义背景）、exports（相册导出）与 screenshots（任务截图）由 Scoop persist 保留。
   - cache、logs、debug、debug_exports 等缓存、日志与调试导出不持久化，更新时会被清理。
   - 普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall maapetit --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/maapetit
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/maapetit -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/maapetit
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/maapetit -g
+       ```
 
 ## march7thassistant
 
@@ -263,19 +335,27 @@
   - March7thAssistant 为便携版应用：userdata 下的 config.yaml（主配置）、accounts（账号）、workflows（任务流）、gacha（抽卡记录）、exports（角色导出）、external（外部工具配置）与 screenshots（手动截图）由 Scoop persist 保留。
   - userdata 下的 logs、cache、temp、state、browser、backup 以及配置备份等日志、缓存、登录状态和临时/备份数据不持久化，更新时会被清理。
   - 普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall march7thassistant --purge 时会一并删除。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/march7thassistant
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/march7thassistant -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/march7thassistant
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/march7thassistant -g
+       ```
 
 ## petitpad
 
@@ -288,19 +368,27 @@
   - PetitPad 不是便携版应用。
   - 其配置、键位与反馈数据存储于“%LOCALAPPDATA%\PetitPad”。
   - 普通卸载不会删除上述数据；执行 scoop uninstall petitpad --purge 时会一并删除，请注意备份！
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/petitpad
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/petitpad -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/petitpad
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/petitpad -g
+       ```
 
 ## piliplus
 
@@ -313,19 +401,27 @@
   - PiliPlus 不是便携版应用。
   - 其设置文件存储于“%APPDATA%\com.example\piliplus”，本地数据存储于“%LOCALAPPDATA%\com.example\piliplus”。
   - 普通卸载不会删除上述数据；执行 scoop uninstall piliplus --purge 时会一并删除，请注意备份！
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/piliplus
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/piliplus -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/piliplus
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/piliplus -g
+       ```
 
 ## ptr
 
@@ -338,19 +434,27 @@
   - ptr 需要已安装 PowerToys（含 PowerToys Run）。
   - ptr 不是便携版应用：配置文件 version.toml 位于“%LOCALAPPDATA%\Microsoft\PowerToys\PowerToys Run\Plugins”，其管理的 PowerToys Run 插件也位于该目录。
   - 普通卸载以及执行 scoop uninstall ptr --purge 都不会清理该目录中的配置与插件；如需移除请手动处理。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/ptr
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/ptr -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/ptr
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/ptr -g
+       ```
 
 ## radeontuner
 
@@ -364,16 +468,24 @@
   - RadeonTuner 为便携版应用：Settings\Settings.json（应用设置）与 Profiles（调校配置）由 Scoop persist 保留；若程序目录不可写，则回退到“%LOCALAPPDATA%\RadeonTuner”。
   - 随附的 Settings\Updater.json、Debug.log（-debug 时生成）等程序自带配置与调试日志不持久化，更新时会被清理。
   - 普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall radeontuner --purge 时会一并删除。若实际使用“%LOCALAPPDATA%\RadeonTuner”回退目录，该目录不会被自动清理，请手动处理。
-- **安装命令**
+- **安装命令：**
 
-   ```powershell
-   scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
-   ```
+  1. 添加 Bucket：
 
-   ```powershell
-   scoop install lssa/radeontuner
-   ```
+     ```powershell
+     scoop bucket add lssa https://github.com/LetsShareAll/ScoopBucket.git
+     ```
 
-   ```powershell
-   sudo scoop install lssa/radeontuner -g
-   ```
+  2. 安装软件（二选一）：
+
+     - 用户安装：
+
+       ```powershell
+       scoop install lssa/radeontuner
+       ```
+
+     - 全局安装：
+
+       ```powershell
+       sudo scoop install lssa/radeontuner -g
+       ```
