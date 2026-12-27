@@ -24,7 +24,7 @@
 
 ## bettergi
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.69.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/bettergi.json)
 - **应用简介：** 更好的原神：基于计算机视觉技术的《原神》自动化辅助工具，支持自动拾取、自动剧情、自动钓鱼、自动伐木、自动刷本等功能。
 - **项目主页：** <https://github.com/babalae/better-genshin-impact>
@@ -57,7 +57,7 @@
 
 ## desktoptwin
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.6.1](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/desktoptwin.json)
 - **应用简介：** 把 Windows 子会话变成桌面上的一扇窗口（桌面分身），让同一台电脑同时运行两套独立的桌面与全屏程序。
 - **项目主页：** <https://github.com/batvbs/DesktopTwin>
@@ -92,7 +92,7 @@
 
 ## fluxdo
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.2.33](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/fluxdo.json)
 - **应用简介：** 一个真诚、友善、团结、专业的 Linux.do 第三方客户端。
 - **项目主页：** <https://github.com/Lingyan000/fluxdo>
@@ -126,7 +126,7 @@
 
 ## hghub
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.0.11](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/hghub.json)
 - **应用简介：** 一个通过插件连接内容的通用视频播放器，支持 HLS 与普通视频、本地收藏、观看历史与续播进度。
 - **项目主页：** <https://github.com/Minireel/HGhub>
@@ -162,7 +162,7 @@
 
 ## ja-netfilter
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2025.3.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ja-netfilter.json)
 - **应用简介：** A Java agent framework for network filtering and license validation manipulation.
 - **项目主页：** <https://gitee.com/ja-netfilter/ja-netfilter>
@@ -196,7 +196,7 @@
 
 ## kazumi
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2.5.1](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/kazumi.json)
 - **应用简介：** 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
 - **项目主页：** <https://kazumi.app/>
@@ -229,7 +229,7 @@
 
 ## lx-music-desktop
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2.12.7](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop.json)
 - **应用简介：** An electron-based music player.
 - **项目主页：** <https://lyswhut.github.io/lx-music-doc>
@@ -261,7 +261,7 @@
 
 ## lx-music-desktop-beta
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2.12.8-beta.1](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop-beta.json)
 - **应用简介：** An electron-based music player - beta version.
 - **项目主页：** <https://lyswhut.github.io/lx-music-doc>
@@ -293,7 +293,7 @@
 
 ## maapetit
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.3.0-beta.5](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/maapetit.json)
 - **应用简介：** 《星布谷地》（Petit Planet）游戏自动化小助手，基于 MaaFramework 与图像识别，支持日常领奖、自动寻路、自动钓鱼等功能。
 - **项目主页：** <https://github.com/architect9331/MaaPetit>
@@ -326,7 +326,7 @@
 
 ## march7thassistant
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2026.12.26](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/march7thassistant.json)
 - **应用简介：** 《崩坏：星穹铁道》开源自动化助手：日常交给三月七，开拓留给你。
 - **项目主页：** <https://github.com/moesnow/March7thAssistant>
@@ -359,7 +359,7 @@
 
 ## petitpad
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2.0.10](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/petitpad.json)
 - **应用简介：** 《星布谷地》（Petit Planet）多协议原生手柄适配工作台，支持 USB/蓝牙直连 DualSense、Xbox/国产手柄与 Switch Pro。
 - **项目主页：** <https://github.com/chixialiangkong/Petit_Planet_DualSense_Controller>
@@ -392,7 +392,7 @@
 
 ## piliplus
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [1.1.6](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/piliplus.json)
 - **应用简介：** 使用 Flutter 开发的 BiliBili 第三方客户端。
 - **项目主页：** <https://github.com/bggRGjQaUbCoE/PiliPlus>
@@ -425,7 +425,7 @@
 
 ## ptr
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.15.2](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ptr.json)
 - **应用简介：** The missing PowerToys Run plugin manager.
 - **项目主页：** <https://github.com/8LWXpg/ptr>
@@ -458,7 +458,7 @@
 
 ## radeontuner
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/a331b3e3949efcae6e8711c373e880c09eb16fb1)
+- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.76.0.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/radeontuner.json)
 - **应用简介：** An easy-to-use alternative to the AMD Adrenalin Software for users who want the basics and use the driver-only install type.
 - **项目主页：** <https://github.com/dumbie/RadeonTuner>
