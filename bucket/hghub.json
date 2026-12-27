@@ -20,12 +20,12 @@
     ],
     "post_uninstall": "if ($purge) { Remove-Item \"$env:APPDATA\\com.hghub.player\", \"$env:LOCALAPPDATA\\com.hghub.player\" -Force -Recurse -ErrorAction SilentlyContinue }",
     "notes": [
-        "需要 Microsoft Edge WebView2 Runtime（Windows 11 通常已预装；缺失时可执行 scoop install extras/webview2）。",
+        "需要 Microsoft Edge WebView2 Runtime（Windows 11 通常已预装；缺失时可执行 `scoop install extras/webview2`）。",
         "HGhub 不内置内容源，也不分发第三方插件；首次使用需在插件中心自行导入 JavaScript 插件。",
-        "HGhub 不是便携版应用：官方 _portable.zip 只是免安装压缩包，数据仍写入用户目录。",
-        "插件、片库、设置、登录 Cookie、网络代理、窗口状态与调试日志等存储于“%APPDATA%\\com.hghub.player”（hpp 子目录、debug.log 等）。",
-        "界面偏好等 WebView2 本地存储与缓存位于“%LOCALAPPDATA%\\com.hghub.player”。",
-        "普通卸载不会删除上述数据；执行 scoop uninstall hghub --purge 时会一并删除，请注意备份！"
+        "HGhub 不是便携版应用：官方 `_portable.zip` 只是免安装压缩包，数据仍写入用户目录。",
+        "插件、片库、设置、登录 Cookie、网络代理、窗口状态与调试日志等存储于 `%APPDATA%\\com.hghub.player`（`hpp` 子目录、`debug.log` 等）。",
+        "界面偏好等 WebView2 本地存储与缓存位于 `%LOCALAPPDATA%\\com.hghub.player`。",
+        "普通卸载不会删除上述数据；执行 `scoop uninstall hghub --purge` 时会一并删除，请注意备份！"
     ],
     "checkver": {
         "github": "https://github.com/Minireel/HGhub"

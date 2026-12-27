@@ -27,9 +27,9 @@
         "userdata\\screenshots"
     ],
     "notes": [
-        "March7thAssistant 为便携版应用：userdata 下的 config.yaml（主配置）、accounts（账号）、workflows（任务流）、gacha（抽卡记录）、exports（角色导出）、external（外部工具配置）与 screenshots（手动截图）由 Scoop persist 保留。",
-        "userdata 下的 logs、cache、temp、state、browser、backup 以及配置备份等日志、缓存、登录状态和临时/备份数据不持久化，更新时会被清理。",
-        "普通卸载不会删除上述由 Scoop persist 保留的数据；执行 scoop uninstall march7thassistant --purge 时会一并删除。"
+        "March7thAssistant 为便携版应用：`userdata` 下的 `config.yaml`（主配置）、`accounts`（账号）、`workflows`（任务流）、`gacha`（抽卡记录）、`exports`（角色导出）、`external`（外部工具配置）与 `screenshots`（手动截图）由 Scoop persist 保留。",
+        "`userdata` 下的 `logs`、`cache`、`temp`、`state`、`browser`、`backup` 以及配置备份等日志、缓存、登录状态和临时/备份数据不持久化，更新时会被清理。",
+        "普通卸载不会删除上述由 Scoop persist 保留的数据；执行 `scoop uninstall march7thassistant --purge` 时会一并删除。"
     ],
     "checkver": {
         "github": "https://github.com/moesnow/March7thAssistant"

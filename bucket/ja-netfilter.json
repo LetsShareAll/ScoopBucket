@@ -15,10 +15,10 @@
         "plugins-custom"
     ],
     "notes": [
-        "ja-netfilter 需要已安装 Java（JDK）运行环境；建议以 -javaagent:<路径>\\ja-netfilter.jar=custom 的方式作为 Java agent 加载，或执行 ja-netfilter 使用 attach 模式。",
-        "ja-netfilter 为便携版应用：仅通过 custom 尾缀使用的 config-custom 与 plugins-custom 目录由 Scoop persist 保留；默认的 config、plugins 不持久化，更新时会被清理。",
-        "建议在 config-custom 与 plugins-custom 中添加或修改配置与插件；官方默认的 config、plugins 不会自动复制到这两个目录，请按需手动复制。",
-        "普通卸载不会删除上述由 Scoop persist 保留的目录；执行 scoop uninstall ja-netfilter --purge 时会一并删除。"
+        "ja-netfilter 需要已安装 Java（JDK）运行环境；建议以 `-javaagent:<路径>\\ja-netfilter.jar=custom` 的方式作为 Java agent 加载，或执行 `ja-netfilter` 使用 `attach` 模式。",
+        "ja-netfilter 为便携版应用：仅通过 `custom` 尾缀使用的 `config-custom` 与 `plugins-custom` 目录由 Scoop persist 保留；默认的 `config`、`plugins` 不持久化，更新时会被清理。",
+        "建议在 `config-custom` 与 `plugins-custom` 中添加或修改配置与插件；官方默认的 `config`、`plugins` 不会自动复制到这两个目录，请按需手动复制。",
+        "普通卸载不会删除上述由 Scoop persist 保留的目录；执行 `scoop uninstall ja-netfilter --purge` 时会一并删除。"
     ],
     "checkver": {
         "url": "https://gitee.com/ja-netfilter/ja-netfilter/releases",
