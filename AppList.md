@@ -29,7 +29,7 @@
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/babalae/better-genshin-impact)
 - **清单：** [bettergi.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/bettergi.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -51,7 +51,7 @@
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/batvbs/DesktopTwin)
 - **清单：** [desktoptwin.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/desktoptwin.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -73,7 +73,7 @@
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/Lingyan000/fluxdo)
 - **清单：** [fluxdo.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/fluxdo.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -95,7 +95,7 @@
 - **许可证：** PolyForm-Noncommercial-1.0.0
 - **主页：** [访问主页](https://github.com/Minireel/HGhub)
 - **清单：** [hghub.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/hghub.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -117,7 +117,7 @@
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://gitee.com/ja-netfilter/ja-netfilter)
 - **清单：** [ja-netfilter.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ja-netfilter.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -139,7 +139,7 @@
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://kazumi.app/)
 - **清单：** [kazumi.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/kazumi.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -161,7 +161,7 @@
 - **许可证：** Apache-2.0
 - **主页：** [访问主页](https://lyswhut.github.io/lx-music-doc)
 - **清单：** [lx-music-desktop.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -183,7 +183,7 @@
 - **许可证：** Apache-2.0
 - **主页：** [访问主页](https://lyswhut.github.io/lx-music-doc)
 - **清单：** [lx-music-desktop-beta.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop-beta.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -205,7 +205,7 @@
 - **许可证：** AGPL-3.0-only
 - **主页：** [访问主页](https://github.com/architect9331/MaaPetit)
 - **清单：** [maapetit.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/maapetit.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -227,7 +227,7 @@
 - **许可证：** GPL-3.0-only
 - **主页：** [访问主页](https://github.com/moesnow/March7thAssistant)
 - **清单：** [march7thassistant.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/march7thassistant.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -249,7 +249,7 @@
 - **许可证：** Proprietary
 - **主页：** [访问主页](https://github.com/chixialiangkong/Petit_Planet_DualSense_Controller)
 - **清单：** [petitpad.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/petitpad.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -271,7 +271,7 @@
 - **许可证：** GPL-3.0
 - **主页：** [访问主页](https://github.com/bggRGjQaUbCoE/PiliPlus)
 - **清单：** [piliplus.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/piliplus.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -293,7 +293,7 @@
 - **许可证：** MIT
 - **主页：** [访问主页](https://github.com/8LWXpg/ptr)
 - **清单：** [ptr.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ptr.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell
@@ -315,7 +315,7 @@
 - **许可证：** Proprietary
 - **主页：** [访问主页](https://github.com/dumbie/RadeonTuner)
 - **清单：** [radeontuner.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/radeontuner.json)
-- **最后更新时间：** 2026-12-27
+- **最后更新时间（UTC-8）：** 2026-12-26
 - **安装命令**
 
    ```powershell

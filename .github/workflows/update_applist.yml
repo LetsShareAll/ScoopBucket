@@ -1,6 +1,9 @@
 name: Update Application List
 
 on:
+  schedule:
+    # 清单由自动更新工作流用 GITHUB_TOKEN 提交，不会触发 push 事件，这里每天定时补跑
+    - cron: '0 0 * * *'
   push:
     paths:
       - "bucket/**" # 只在 bucket 目录下的文件变更时触发

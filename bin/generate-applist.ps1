@@ -1,6 +1,7 @@
 param(
     [string]$BucketPath = '../bucket',
-    [string]$OutputPath = '../AppList.md'
+    [string]$OutputPath = '../AppList.md',
+    [int]$UtcOffsetHours = -8
 )
 
 try {
@@ -17,6 +18,8 @@ try {
         return [regex]::Unescape($Text)
     }
 
+    $utcOffsetLabel = if ($UtcOffsetHours -ge 0) { "+$UtcOffsetHours" } else { "$UtcOffsetHours" }
+
     $text = @{
         PageTitle = ConvertFrom-UnicodeEscape('# \u5e94\u7528\u5217\u8868')
         TipCopy = ConvertFrom-UnicodeEscape('> \u6bcf\u4e2a\u4ee3\u7801\u5757\u53f3\u4e0a\u89d2\u90fd\u6709\u590d\u5236\u6309\u94ae\uff0c\u53ef\u6309\u9700\u5206\u522b\u590d\u5236\u4e0b\u9762\u7684\u547d\u4ee4\u3002')
@@ -30,7 +33,7 @@ try {
         LicenseLabel = ConvertFrom-UnicodeEscape('- **\u8bb8\u53ef\u8bc1\uff1a**')
         HomepageLabel = ConvertFrom-UnicodeEscape('- **\u4e3b\u9875\uff1a**')
         ManifestLabel = ConvertFrom-UnicodeEscape('- **\u6e05\u5355\uff1a**')
-        UpdatedLabel = ConvertFrom-UnicodeEscape('- **\u6700\u540e\u66f4\u65b0\u65f6\u95f4\uff1a**')
+        UpdatedLabel = ConvertFrom-UnicodeEscape("- **\u6700\u540e\u66f4\u65b0\u65f6\u95f4\uff08UTC$UtcOffsetLabel\uff09\uff1a**")
         CommandHeading = ConvertFrom-UnicodeEscape('- **\u5b89\u88c5\u547d\u4ee4**')
         StatusLabel = ConvertFrom-UnicodeEscape('- **\u72b6\u6001\uff1a**')
         ParseFailed = ConvertFrom-UnicodeEscape('\u6e05\u5355\u89e3\u6790\u5931\u8d25')
@@ -42,6 +45,37 @@ try {
         $slug = $slug -replace '[^\p{L}\p{N}\s_-]', ''
         $slug = $slug -replace '\s+', '-'
         return $slug
+    }
+
+    # Use the last git commit that touched each manifest (committer date),
+    # converted to the configured fixed UTC offset. Checkout timestamps are
+    # not stable and do not represent when a package was actually updated.
+    function Get-ManifestUpdatedDate([string]$ManifestPath) {
+        $gitCommand = Get-Command git -ErrorAction SilentlyContinue
+        if (-not $gitCommand) { return $null }
+
+        $fullManifestPath = [System.IO.Path]::GetFullPath($ManifestPath)
+        $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
+        $rootPrefix = $repoRoot.TrimEnd('\', '/') + [System.IO.Path]::DirectorySeparatorChar
+        if (-not $fullManifestPath.StartsWith($rootPrefix, [System.StringComparison]::OrdinalIgnoreCase)) {
+            return $null
+        }
+        $relativePath = $fullManifestPath.Substring($rootPrefix.Length).Replace('\', '/')
+
+        try {
+            $commitIso = & $gitCommand.Source -C $repoRoot log -1 --format=%cI -- $relativePath 2>$null
+            if ($LASTEXITCODE -ne 0) { return $null }
+            if (-not $commitIso) { return $null }
+            $commitIso = ($commitIso | Select-Object -First 1).ToString().Trim()
+            if (-not $commitIso) { return $null }
+
+            $commitTime = [DateTimeOffset]::Parse($commitIso, [System.Globalization.CultureInfo]::InvariantCulture)
+            $offset = [TimeSpan]::FromHours($UtcOffsetHours)
+            return $commitTime.ToOffset($offset).ToString('yyyy-MM-dd', [System.Globalization.CultureInfo]::InvariantCulture)
+        }
+        catch {
+            return $null
+        }
     }
 
     # Sort by manifest file name so every generated list has the same order
@@ -77,7 +111,8 @@ try {
                 $homepageMarkdown = '-'
             }
 
-            $lastModified = $file.LastWriteTime.ToString('yyyy-MM-dd')
+            $lastModified = Get-ManifestUpdatedDate $file.FullName
+            if (-not $lastModified) { $lastModified = $text.Unknown }
             $anchor = Get-AppAnchor $name
 
             $indexLines += "- [$name](#$anchor)"
