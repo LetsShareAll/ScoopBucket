@@ -126,8 +126,8 @@
 
 ## hghub
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
-- **版本信息：** [0.0.11](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/hghub.json)
+- **更新时间（UTC-8）：** [2026-12-27](https://github.com/LetsShareAll/ScoopBucket/commit/fabb9f697b77de3a1506fb08c14adac9f683e68d)
+- **版本信息：** [0.0.12](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/hghub.json)
 - **应用简介：** 一个通过插件连接内容的通用视频播放器，支持 HLS 与普通视频、本地收藏、观看历史与续播进度。
 - **项目主页：** <https://github.com/Minireel/HGhub>
 - **许可协议：** PolyForm-Noncommercial-1.0.0
@@ -196,8 +196,8 @@
 
 ## kazumi
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
-- **版本信息：** [2.5.1](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/kazumi.json)
+- **更新时间（UTC-8）：** [2026-12-28](https://github.com/LetsShareAll/ScoopBucket/commit/a9eed833c0eff3ba8ddd76d7d81cb8555b077f71)
+- **版本信息：** [2.5.2](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/kazumi.json)
 - **应用简介：** 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
 - **项目主页：** <https://kazumi.app/>
 - **许可协议：** GPL-3.0
