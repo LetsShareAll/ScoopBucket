@@ -57,8 +57,8 @@
 
 ## desktoptwin
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
-- **版本信息：** [0.6.1](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/desktoptwin.json)
+- **更新时间（UTC-8）：** [2026-12-30](https://github.com/LetsShareAll/ScoopBucket/commit/3cefe6e21d2401fbf14487b0140c7c771b8788e1)
+- **版本信息：** [0.6.2](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/desktoptwin.json)
 - **应用简介：** 把 Windows 子会话变成桌面上的一扇窗口（桌面分身），让同一台电脑同时运行两套独立的桌面与全屏程序。
 - **项目主页：** <https://github.com/batvbs/DesktopTwin>
 - **许可协议：** GPL-3.0-only
