@@ -126,7 +126,7 @@
 
 ## hghub
 
-- **更新时间（UTC-8）：** [2026-12-27](https://github.com/LetsShareAll/ScoopBucket/commit/fabb9f697b77de3a1506fb08c14adac9f683e68d)
+- **更新时间（UTC-8）：** [2027-01-01](https://github.com/LetsShareAll/ScoopBucket/commit/daafe552c1e31fa122493ac598b9bed314bca24b)
 - **版本信息：** [0.0.12](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/hghub.json)
 - **应用简介：** 一个通过插件连接内容的通用视频播放器，支持 HLS 与普通视频、本地收藏、观看历史与续播进度。
 - **项目主页：** <https://minireel.github.io/HGhub/>
