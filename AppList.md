@@ -27,7 +27,7 @@
 - **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [0.69.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/bettergi.json)
 - **应用简介：** 更好的原神：基于计算机视觉技术的《原神》自动化辅助工具，支持自动拾取、自动剧情、自动钓鱼、自动伐木、自动刷本等功能。
-- **项目主页：** <https://github.com/babalae/better-genshin-impact>
+- **项目主页：** <https://www.bettergi.com/>
 - **许可协议：** GPL-3.0-only
 - **注意事项：**
   - BetterGI 为便携版应用：`User`（配置、脚本、键鼠录制、插件数据等）、`Plugins`（已安装插件及可选运行时）与 `log\screenshot`（手动截图）由 Scoop persist 保留。
@@ -296,7 +296,7 @@
 - **更新时间（UTC-8）：** [2026-12-31](https://github.com/LetsShareAll/ScoopBucket/commit/6bb5d8690dbe9947ed1572b8e62ded674c37fc3c)
 - **版本信息：** [0.3.0-beta.6](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/maapetit.json)
 - **应用简介：** 《星布谷地》（Petit Planet）游戏自动化小助手，基于 MaaFramework 与图像识别，支持日常领奖、自动寻路、自动钓鱼等功能。
-- **项目主页：** <https://github.com/architect9331/MaaPetit>
+- **项目主页：** <https://maapetit.com/>
 - **许可协议：** AGPL-3.0-only
 - **注意事项：**
   - MaaPetit 为便携版应用：`config`（配置、账号与统计等）、`assets`（自定义背景）、`exports`（相册导出）与 `screenshots`（任务截图）由 Scoop persist 保留。
@@ -329,7 +329,7 @@
 - **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
 - **版本信息：** [2026.12.26](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/march7thassistant.json)
 - **应用简介：** 《崩坏：星穹铁道》开源自动化助手：日常交给三月七，开拓留给你。
-- **项目主页：** <https://github.com/moesnow/March7thAssistant>
+- **项目主页：** <https://m7a.top/>
 - **许可协议：** GPL-3.0-only
 - **注意事项：**
   - March7thAssistant 为便携版应用：`userdata` 下的 `config.yaml`（主配置）、`accounts`（账号）、`workflows`（任务流）、`gacha`（抽卡记录）、`exports`（角色导出）、`external`（外部工具配置）与 `screenshots`（手动截图）由 Scoop persist 保留。
