@@ -229,8 +229,8 @@
 
 ## lx-music-desktop
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
-- **版本信息：** [2.12.7](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop.json)
+- **更新时间（UTC-8）：** [2027-01-01](https://github.com/LetsShareAll/ScoopBucket/commit/c72f0659ebc6e86c6b81dc5e61ced1120535811f)
+- **版本信息：** [2.12.8](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop.json)
 - **应用简介：** An electron-based music player.
 - **项目主页：** <https://lyswhut.github.io/lx-music-doc>
 - **许可协议：** Apache-2.0
@@ -458,8 +458,8 @@
 
 ## radeontuner
 
-- **更新时间（UTC-8）：** [2026-12-26](https://github.com/LetsShareAll/ScoopBucket/commit/5fed13ecf0095f0baa01f4c268a9f0ac47421bc5)
-- **版本信息：** [0.76.0.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/radeontuner.json)
+- **更新时间（UTC-8）：** [2027-01-01](https://github.com/LetsShareAll/ScoopBucket/commit/c5a495e44b9e1fd17dc5f901a80b855b4a894591)
+- **版本信息：** [0.77.0.0](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/radeontuner.json)
 - **应用简介：** An easy-to-use alternative to the AMD Adrenalin Software for users who want the basics and use the driver-only install type.
 - **项目主页：** <https://github.com/dumbie/RadeonTuner>
 - **许可协议：** Proprietary
